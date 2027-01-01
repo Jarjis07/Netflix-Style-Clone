@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mega Project 1</title>
+    <style>
+        .background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 100vh;
+            width: 100vw;
+            background-image: url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f562aaf4-5dbb-4603-a32b-6ef6c2230136/dh0w8qv-9d8ee6b2-b41a-4681-ab9b-8a227560dc75.jpg/v1/fill/w_1192,h_670,q_70,strp/the_netflix_login_background__canada__2024___by_logofeveryt_dh0w8qv-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6IlwvZlwvZjU2MmFhZjQtNWRiYi00NjAzLWEzMmItNmVmNmMyMjMwMTM2XC9kaDB3OHF2LTlkOGVlNmIyLWI0MWEtNDY4MS1hYjliLThhMjI3NTYwZGM3NS5qcGciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.LOYKSxIDqfPwWHR0SSJ-ugGQ6bECF0yO6Cmc0F26CQs');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            z-index: -1;
+            filter: brightness(40%);
+        }
+
+
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        nav {
+            display: flex;
+            justify-items: center;
+            align-items: center;
+        }
+
+        ul {
+            display: flex;
+            list-style: none;
+            justify-items: right;
+            align-items: center;
+            gap: 23px;
+            padding-left: 500px;
+            font-size: 33px;
+            color: whitesmoke;
+        }
+
+        .icon {
+            padding-left: 170px;
+            font-size: 39px;
+            color: red;
+            font-weight: bolder;
+
+        }
+
+        .signin {
+            color: antiquewhite;
+            background: red;
+            border: 2px;
+            border-radius: 5px;
+            font-size: 23px;
+        }
+
+        .heading {
+            display: flex;
+            align-items: center;
+            justify-items: center;
+            padding-left: 329px;
+            font-size: 39px;
+            padding-top: 93px;
+            color: white;
+        }
+
+        .rule {
+            color: white;
+            font-size: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .signup {
+            color: floralwhite;
+            padding-top: 12px;
+            display: flex;
+            justify-content: center;
+            font-size: 30px;
+        }
+
+        .details {
+            padding-left: 400px;
+            display: flex;
+            color: azure;
+            padding-top: 23px;
+        }
+
+        .details input {
+            width: 450px;
+            font-size: 27px;
+            background: none;
+            border: 2px solid white;
+        }
+
+        .details input::placeholder {
+            color: whitesmoke;
+            font-size: 27px;
+            padding: 10px 20px;
+
+
+        }
+
+        .details button {
+            color: white;
+            background-color: red;
+            border: 2px;
+            border-radius: 4px;
+            width: 80px;
+            font-size: 21px;
+        }
+
+        .tn {
+            color: whitesmoke;
+            font-size: 34px;
+            padding-left: 120px;
+            padding-top: 33px;
+        }
+    .line {
+    width: 100vw;
+    height: 6px; /* height jitna zyada, utna bada curve */
+    background-color: red;
+    border-top-left-radius: 300% 300%;
+    border-top-right-radius: 300% 300%;
+    margin-top: 40px;
+}
+
+
+
+        .trending {
+    display: flex;
+    flex-direction: row;
+    gap: 35px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    padding-left: 110px;
+    padding-top: 25px;
+    scroll-behavior: smooth;
+}
+
+.trending > div {
+    flex: 0 0 auto;
+}
+.trending::-webkit-scrollbar{
+    display: none;
+    scrollbar-width: none;
+}
+
+        .royals {
+            background-image: url(https://occ-0-8447-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABYVcRfFB91jy3f8-_Alb6H4RUzqXFRA7ejjOfCOXF20XLRVeCyT3ZFEimKbZAimt2ayVUWXSnp6ApNxpoK0mA3XzJD__irrDkdMD6lDrOFPSvQqP8s0xn2dNBaU9JxIu4lUd.webp?r=63b);
+            height: 270px;
+            width: 196px;
+            border-radius: 10px;
+            color: white;
+            border: 2px solid white;
+            font-size: 103px;
+            
+            .diplomat {
+                color: white;
+                background-image: url(https://occ-0-8447-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABUbEuw4gn448vhUbeTgwsmEsA4ZhBFHAbPyFyAk414jH72BDs0ALdA2TEDez1mRZHuyUjlpB_EL0LxkrymlRyHs2joUg2Izzl4Q.webp?r=ad2);
+                height: 270px;
+                width: 196px;
+                border-radius: 10px;
+                border: 2px solid white;
+                font-size: 103px;
+            }
+        }
+        .chaava {
+            color: white;
+            border: 2px solid white;
+            font-size: 103px;
+            background-image: url(https://occ-0-8447-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABWtQdcUd4n6VKz6HTm_IbI2cOq0VDU7fDQpomIXBLuCYqtJ4j8hj2pz7j6spnX2osjRgTMJQ9xkMieYZWqC6xC8G4tGlTLJBm3I.webp?r=cc2);
+            height: 270px;
+            width: 196px;
+            border-radius: 10px;
+        }
+        .goodbad {
+            border: 2px solid white;
+            font-size: 103px;
+            background-image: url(https://occ-0-8447-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABf4wStrKekb1hEKRFD141eOa8rGZTWJK1QxVF2zxvJDivIDqQMNDUmh_d33HVtAxToXkZlAeLEzdhxPXCskBuNsi4X_wSv2Brzk.webp?r=7de);
+            height: 270px;
+            width: 196px;
+            color: white;
+            border-radius: 10px;
+        }
+        .court {
+            border: 2px solid white;
+            font-size: 103px;
+        color: white;
+        background-image: url(https://occ-0-8447-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABWICODelnT-cKofOSQdhQLss6C_fBti54ArwGM-lgCDCuQPcFWvvy5LVqIGVRrfpZWazXC7nexAvrML9AMcHfGXHY-atDP2BFyE.webp?r=cff);
+        height: 270px;
+            width: 196px;
+            border-radius: 10px;
+        }
+        .jewelthief {
+            border: 2px solid white;
+            color: white;
+            font-size: 103px;
+            background-image: url(https://occ-0-8447-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABevU_rod-DWQFVDKVJIZa2-B1BHMVv0YOFyu9puZxb2zdWcFd8hyhIG1NnR9eU7UZffMFgfm1dmtmdb7Z81lqIYZY3eSFu3RPseVoODvi9H2vIDD-JEJLYo2RWZ_WkfjXSJY.webp?r=0d8);
+            height: 270px;
+            width: 196px;
+            border-radius: 10px;
+        }
+        .pushpa2 {
+            border: 2px solid white;
+            color: white;
+            
+            font-size: 103px;
+            background-image: url(https://occ-0-8447-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABcBQAzZgCcAJyLKGf0x3EjJHKr1h1oCRUQDfVspaHXampP-RjiOkIRlWBz7ViFOvUI1EdPSRcxoOPmB7paPLi52W4OmQZJ4NDMQ.webp?r=a92);
+            height: 270px;
+            width: 196px;
+            border-radius: 10px;
+            text-decoration-line: overline;
+        }
+        
+
+    </style>
+</head>
+
+<body>
+    <div class="background"> </div>
+    <nav>
+        <div class="icon">
+            NETFLIX
+        </div>
+        <ul>
+            <li>Home</li>
+            <li>About Us</li>
+            <li><Button class="signin">Signin</Button></li>
+        </ul>
+
+    </nav>
+    <div class="heading">
+        <h1>Unlimited Movies,
+            T.V Show And More</h1>
+    </div>
+    <span class="rule"> Start At $2 Cancel any time</span>
+    <div class="signup">
+        Ready To Watch
+    </div>
+    <div class="details">
+        <input type="email" placeholder="Type Your Email">
+        <button type="submit">Submit</button>
+    </div>
+    <div class="line">
+
+    </div>
+    <h1 class="tn">Trending Now</h1>
+    <div class="trending">
+        <div class="royals">1</div>
+        <div class="diplomat">2</div>
+        <div class="chaava">3</div>
+        <div class="goodbad">4</div>
+        <div class="court">5</div>
+        <div class="jewelthief">6</div>
+        <div class="pushpa2">7</div>
+
+    </div>
+    <footer>
+        <div class="signup">
+        Ready To Watch
+    </div>
+    <div class="details">
+        <input type="email" placeholder="Type Your Email">
+        <button type="submit">Submit</button>
+    </div>
+    </footer>
+</body>
+
+</html>
